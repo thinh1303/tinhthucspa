@@ -1,0 +1,6 @@
+{
+  "name": "Quản lý Spa",
+  "description": "Hệ thống quản lý Spa chuyên nghiệp tích hợp quản lý lịch hẹn, thu chi, nhân viên, khách hàng, gói liệu trình nhiều buổi, danh mục sản phẩm, khiếu nại qua QR Code và báo cáo doanh thu thời gian thực.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
